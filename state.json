@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T18:45:13.486Z",
+  "updatedAt": "2026-12-12T18:46:00.820Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -559,6 +559,39 @@
       },
       "stamps": {
         "states": "2026-12-12T18:44:43.364Z"
+      }
+    },
+    "emythrevisited": {
+      "updatedAt": "2026-12-12T18:45:30.726Z",
+      "value": {
+        "states": [
+          "alinacak"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:45:30.726Z"
+      }
+    },
+    "musashiroman": {
+      "updatedAt": "2026-12-12T18:45:38.796Z",
+      "value": {
+        "states": [
+          "alinacak"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:45:38.796Z"
+      }
+    },
+    "blueoceanstrategy": {
+      "updatedAt": "2026-12-12T18:45:55.158Z",
+      "value": {
+        "states": [
+          "alinacak"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:45:55.158Z"
       }
     }
   },
