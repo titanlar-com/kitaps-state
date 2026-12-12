@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T18:46:02.368Z",
+  "updatedAt": "2026-12-12T18:46:57.392Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -603,6 +603,17 @@
       },
       "stamps": {
         "states": "2026-12-12T18:46:01.545Z"
+      }
+    },
+    "influence": {
+      "updatedAt": "2026-12-12T18:46:27.275Z",
+      "value": {
+        "states": [
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:46:27.275Z"
       }
     }
   },
