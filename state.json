@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T15:16:31.871Z",
+  "updatedAt": "2026-12-12T15:42:38.408Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -249,6 +249,17 @@
       },
       "stamps": {
         "states": "2026-12-12T15:16:09.307Z"
+      }
+    },
+    "howtobeastoic": {
+      "updatedAt": "2026-12-12T15:42:08.383Z",
+      "value": {
+        "states": [
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T15:42:08.383Z"
       }
     }
   },
