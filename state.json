@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T18:57:59.230Z",
+  "updatedAt": "2026-12-12T18:58:31.423Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -911,6 +911,17 @@
       },
       "stamps": {
         "states": "2026-12-12T18:57:59.230Z"
+      }
+    },
+    "thinkinginsystems": {
+      "updatedAt": "2026-12-12T18:58:01.316Z",
+      "value": {
+        "states": [
+          "alinacak"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:58:01.316Z"
       }
     }
   },
