@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T21:01:40.002Z",
+  "updatedAt": "2026-12-12T21:05:57.478Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -508,14 +508,15 @@
       }
     },
     "competitivestrategy": {
-      "updatedAt": "2026-12-12T18:44:08.946Z",
+      "updatedAt": "2026-12-12T21:05:50.226Z",
       "value": {
         "states": [
-          "alinacak"
+          "alinacak",
+          "onemli"
         ]
       },
       "stamps": {
-        "states": "2026-12-12T18:44:08.946Z"
+        "states": "2026-12-12T21:05:50.226Z"
       }
     },
     "innovatorsdilemma": {
