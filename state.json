@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T18:50:20.913Z",
+  "updatedAt": "2026-12-12T18:52:07.476Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -658,6 +658,28 @@
       },
       "stamps": {
         "states": "2026-12-12T18:49:50.801Z"
+      }
+    },
+    "emotionalintelligence": {
+      "updatedAt": "2026-12-12T18:51:37.386Z",
+      "value": {
+        "states": [
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:51:37.386Z"
+      }
+    },
+    "oncompetition": {
+      "updatedAt": "2026-12-12T18:52:03.436Z",
+      "value": {
+        "states": [
+          "alinacak"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:52:03.436Z"
       }
     }
   },
