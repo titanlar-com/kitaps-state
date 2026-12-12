@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T21:00:34.881Z",
+  "updatedAt": "2026-12-12T21:00:54.446Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -585,14 +585,15 @@
       }
     },
     "blueoceanstrategy": {
-      "updatedAt": "2026-12-12T18:45:55.158Z",
+      "updatedAt": "2026-12-12T21:00:51.254Z",
       "value": {
         "states": [
-          "alinacak"
+          "alinacak",
+          "onemli"
         ]
       },
       "stamps": {
-        "states": "2026-12-12T18:45:55.158Z"
+        "states": "2026-12-12T21:00:51.254Z"
       }
     },
     "五輪書gorinnosho": {
