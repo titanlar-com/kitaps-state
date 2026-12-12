@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T23:11:42.727Z",
+  "updatedAt": "2026-12-12T23:18:45.762Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -1037,6 +1037,18 @@
       },
       "stamps": {
         "states": "2026-12-12T23:11:29.122Z"
+      }
+    },
+    "smartchoices": {
+      "updatedAt": "2026-12-12T23:18:45.762Z",
+      "value": {
+        "states": [
+          "onemli",
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T23:18:45.762Z"
       }
     }
   },
