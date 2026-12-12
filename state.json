@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T18:30:48.416Z",
+  "updatedAt": "2026-12-12T18:44:32.860Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -188,12 +188,14 @@
       }
     },
     "effectiveexecutive": {
-      "updatedAt": "2026-11-08T15:40:39.652Z",
+      "updatedAt": "2026-12-12T18:44:14.154Z",
       "value": {
-        "states": []
+        "states": [
+          "alinacak"
+        ]
       },
       "stamps": {
-        "states": "2026-11-08T15:40:39.652Z"
+        "states": "2026-12-12T18:44:14.154Z"
       }
     },
     "intelligentthinking": {
@@ -491,6 +493,61 @@
       },
       "stamps": {
         "states": "2026-12-12T18:30:48.416Z"
+      }
+    },
+    "gettingtoyes": {
+      "updatedAt": "2026-12-12T18:44:02.787Z",
+      "value": {
+        "states": [
+          "alinacak"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:44:02.787Z"
+      }
+    },
+    "competitivestrategy": {
+      "updatedAt": "2026-12-12T18:44:08.946Z",
+      "value": {
+        "states": [
+          "alinacak"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:44:08.946Z"
+      }
+    },
+    "innovatorsdilemma": {
+      "updatedAt": "2026-12-12T18:44:18.413Z",
+      "value": {
+        "states": [
+          "alinacak"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:44:18.413Z"
+      }
+    },
+    "madetostick": {
+      "updatedAt": "2026-12-12T18:44:27.053Z",
+      "value": {
+        "states": [
+          "alinacak"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:44:27.053Z"
+      }
+    },
+    "nonviolentcommunication": {
+      "updatedAt": "2026-12-12T18:44:29.806Z",
+      "value": {
+        "states": [
+          "alinacak"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:44:29.806Z"
       }
     }
   },
