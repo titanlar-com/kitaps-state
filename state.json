@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T20:58:41.726Z",
+  "updatedAt": "2026-12-12T21:00:34.881Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -529,14 +529,15 @@
       }
     },
     "madetostick": {
-      "updatedAt": "2026-12-12T18:44:27.053Z",
+      "updatedAt": "2026-12-12T21:00:30.242Z",
       "value": {
         "states": [
-          "alinacak"
+          "alinacak",
+          "onemli"
         ]
       },
       "stamps": {
-        "states": "2026-12-12T18:44:27.053Z"
+        "states": "2026-12-12T21:00:30.242Z"
       }
     },
     "nonviolentcommunication": {
