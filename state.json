@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T18:26:54.514Z",
+  "updatedAt": "2026-12-12T18:30:48.416Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -403,6 +403,94 @@
       },
       "stamps": {
         "states": "2026-12-12T18:26:54.514Z"
+      }
+    },
+    "atomichabitsworkbook": {
+      "updatedAt": "2026-12-12T18:30:48.416Z",
+      "value": {
+        "states": [
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:30:48.416Z"
+      }
+    },
+    "hbrs10mustreadsonstrategy": {
+      "updatedAt": "2026-12-12T18:30:48.416Z",
+      "value": {
+        "states": [
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:30:48.416Z"
+      }
+    },
+    "ilmodernoprincipe": {
+      "updatedAt": "2026-12-12T18:30:48.416Z",
+      "value": {
+        "states": [
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:30:48.416Z"
+      }
+    },
+    "bedenyuzyapisivekarakter": {
+      "updatedAt": "2026-12-12T18:30:48.416Z",
+      "value": {
+        "states": [
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:30:48.416Z"
+      }
+    },
+    "отцыидети": {
+      "updatedAt": "2026-12-12T18:30:48.416Z",
+      "value": {
+        "states": [
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:30:48.416Z"
+      }
+    },
+    "ρητορικη": {
+      "updatedAt": "2026-12-12T18:30:48.416Z",
+      "value": {
+        "states": [
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:30:48.416Z"
+      }
+    },
+    "saleseffectivenesstraining": {
+      "updatedAt": "2026-12-12T18:30:48.416Z",
+      "value": {
+        "states": [
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:30:48.416Z"
+      }
+    },
+    "marketingsecrets": {
+      "updatedAt": "2026-12-12T18:30:48.416Z",
+      "value": {
+        "states": [
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:30:48.416Z"
       }
     }
   },
