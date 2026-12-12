@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T23:10:15.516Z",
+  "updatedAt": "2026-12-12T23:10:25.401Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -624,15 +624,15 @@
       }
     },
     "ongrandstrategy": {
-      "updatedAt": "2026-12-12T21:13:21.858Z",
+      "updatedAt": "2026-12-12T23:10:24.412Z",
       "value": {
         "states": [
-          "alinacak",
-          "onemli"
+          "onemli",
+          "alindi"
         ]
       },
       "stamps": {
-        "states": "2026-12-12T21:13:21.858Z"
+        "states": "2026-12-12T23:10:24.412Z"
       }
     },
     "practiceofmanagement": {
