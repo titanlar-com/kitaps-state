@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T23:19:39.134Z",
+  "updatedAt": "2026-12-12T23:22:07.444Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -695,15 +695,15 @@
       }
     },
     "leanstartup": {
-      "updatedAt": "2026-12-12T21:20:38.165Z",
+      "updatedAt": "2026-12-12T23:22:05.470Z",
       "value": {
         "states": [
-          "alinacak",
-          "onemli"
+          "onemli",
+          "alindi"
         ]
       },
       "stamps": {
-        "states": "2026-12-12T21:20:38.165Z"
+        "states": "2026-12-12T23:22:05.470Z"
       }
     },
     "whatisman": {
