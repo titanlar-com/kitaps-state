@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T18:52:07.476Z",
+  "updatedAt": "2026-12-12T18:56:39.522Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -681,7 +681,21 @@
       "stamps": {
         "states": "2026-12-12T18:52:03.436Z"
       }
+    },
+    "leanstartup": {
+      "updatedAt": "2026-12-12T18:56:09.445Z",
+      "value": {
+        "states": [
+          "alinacak"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:56:09.445Z"
+      }
     }
   },
-  "queue": null
+  "queue": {
+    "updatedAt": "2026-12-12T18:56:22.666Z",
+    "value": []
+  }
 }
