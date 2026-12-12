@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T23:18:45.762Z",
+  "updatedAt": "2026-12-12T23:19:39.134Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -556,14 +556,15 @@
       }
     },
     "goodstrategybadstrategy": {
-      "updatedAt": "2026-12-12T18:44:43.364Z",
+      "updatedAt": "2026-12-12T23:19:25.186Z",
       "value": {
         "states": [
-          "alinacak"
+          "alinacak",
+          "onemli"
         ]
       },
       "stamps": {
-        "states": "2026-12-12T18:44:43.364Z"
+        "states": "2026-12-12T23:19:25.186Z"
       }
     },
     "emythrevisited": {
@@ -579,18 +580,7 @@
       }
     },
     "musashiroman": {
-      "updatedAt": "2026-12-12T18:45:38.796Z",
-      "value": {
-        "states": [
-          "alinacak"
-        ]
-      },
-      "stamps": {
-        "states": "2026-12-12T18:45:38.796Z"
-      }
-    },
-    "blueoceanstrategy": {
-      "updatedAt": "2026-12-12T21:00:51.254Z",
+      "updatedAt": "2026-12-12T23:19:27.401Z",
       "value": {
         "states": [
           "alinacak",
@@ -598,7 +588,19 @@
         ]
       },
       "stamps": {
-        "states": "2026-12-12T21:00:51.254Z"
+        "states": "2026-12-12T23:19:27.401Z"
+      }
+    },
+    "blueoceanstrategy": {
+      "updatedAt": "2026-12-12T23:19:33.661Z",
+      "value": {
+        "states": [
+          "onemli",
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T23:19:33.661Z"
       }
     },
     "五輪書gorinnosho": {
