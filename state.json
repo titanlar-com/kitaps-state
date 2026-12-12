@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T23:22:07.444Z",
+  "updatedAt": "2026-12-12T23:29:39.507Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -1051,6 +1051,18 @@
       },
       "stamps": {
         "states": "2026-12-12T23:18:45.762Z"
+      }
+    },
+    "huhdetechniekvanhetomdenken": {
+      "updatedAt": "2026-12-12T23:29:39.507Z",
+      "value": {
+        "states": [
+          "onemli",
+          "alinacak"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T23:29:39.507Z"
       }
     }
   },
