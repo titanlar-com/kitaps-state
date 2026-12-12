@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T23:10:39.501Z",
+  "updatedAt": "2026-12-12T23:10:47.870Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -1013,6 +1013,18 @@
       },
       "stamps": {
         "states": "2026-12-12T22:30:36.859Z"
+      }
+    },
+    "ιστοριαιpeloponnesossavasitarihi": {
+      "updatedAt": "2026-12-12T23:10:47.476Z",
+      "value": {
+        "states": [
+          "onemli",
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T23:10:47.476Z"
       }
     }
   },
