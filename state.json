@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T22:30:40.049Z",
+  "updatedAt": "2026-12-12T23:10:15.516Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -496,15 +496,15 @@
       }
     },
     "gettingtoyes": {
-      "updatedAt": "2026-12-12T21:01:38.959Z",
+      "updatedAt": "2026-12-12T23:10:14.182Z",
       "value": {
         "states": [
-          "alinacak",
-          "onemli"
+          "onemli",
+          "alindi"
         ]
       },
       "stamps": {
-        "states": "2026-12-12T21:01:38.959Z"
+        "states": "2026-12-12T23:10:14.182Z"
       }
     },
     "competitivestrategy": {
