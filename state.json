@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-08T15:41:09.660Z",
+  "updatedAt": "2026-12-12T10:20:27.198Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -205,6 +205,17 @@
       },
       "stamps": {
         "states": "2026-10-22T03:32:22.429Z"
+      }
+    },
+    "intelligentinvestor": {
+      "updatedAt": "2026-12-12T10:19:57.155Z",
+      "value": {
+        "states": [
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T10:19:57.155Z"
       }
     }
   },
