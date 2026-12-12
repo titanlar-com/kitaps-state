@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T22:13:25.148Z",
+  "updatedAt": "2026-12-12T22:30:40.049Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -1001,6 +1001,17 @@
       },
       "stamps": {
         "states": "2026-12-12T22:13:19.573Z"
+      }
+    },
+    "grandchessboardamericanprimacyanditsgeostrategicimperatives": {
+      "updatedAt": "2026-12-12T22:30:36.859Z",
+      "value": {
+        "states": [
+          "onemli"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T22:30:36.859Z"
       }
     }
   },
