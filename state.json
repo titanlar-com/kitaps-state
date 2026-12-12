@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T18:44:32.860Z",
+  "updatedAt": "2026-12-12T18:45:13.486Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -548,6 +548,17 @@
       },
       "stamps": {
         "states": "2026-12-12T18:44:29.806Z"
+      }
+    },
+    "goodstrategybadstrategy": {
+      "updatedAt": "2026-12-12T18:44:43.364Z",
+      "value": {
+        "states": [
+          "alinacak"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:44:43.364Z"
       }
     }
   },
