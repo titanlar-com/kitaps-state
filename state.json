@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T18:46:00.820Z",
+  "updatedAt": "2026-12-12T18:46:02.368Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -592,6 +592,17 @@
       },
       "stamps": {
         "states": "2026-12-12T18:45:55.158Z"
+      }
+    },
+    "五輪書gorinnosho": {
+      "updatedAt": "2026-12-12T18:46:01.545Z",
+      "value": {
+        "states": [
+          "alinacak"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-12T18:46:01.545Z"
       }
     }
   },
