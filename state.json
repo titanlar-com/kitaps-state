@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T06:07:43.280Z",
+  "updatedAt": "2026-12-13T06:53:14.049Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -554,15 +554,16 @@
       }
     },
     "goodstrategybadstrategy": {
-      "updatedAt": "2026-12-12T23:19:25.186Z",
+      "updatedAt": "2026-12-13T06:52:44.035Z",
       "value": {
         "states": [
           "alinacak",
-          "onemli"
+          "onemli",
+          "bulunamadi"
         ]
       },
       "stamps": {
-        "states": "2026-12-12T23:19:25.186Z"
+        "states": "2026-12-13T06:52:44.035Z"
       }
     },
     "emythrevisited": {
