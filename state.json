@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T23:29:39.507Z",
+  "updatedAt": "2026-12-13T06:07:43.280Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -188,14 +188,12 @@
       }
     },
     "effectiveexecutive": {
-      "updatedAt": "2026-12-12T19:18:52.420Z",
+      "updatedAt": "2026-12-13T06:07:43.280Z",
       "value": {
-        "states": [
-          "alindi"
-        ]
+        "states": []
       },
       "stamps": {
-        "states": "2026-12-12T19:18:52.420Z"
+        "states": "2026-12-13T06:07:43.280Z"
       }
     },
     "intelligentthinking": {
