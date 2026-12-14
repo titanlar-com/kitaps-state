@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T06:53:14.049Z",
+  "updatedAt": "2026-12-14T05:30:48.299Z",
   "books": {
     "innovators": {
       "updatedAt": "2026-10-21T21:42:57.661Z",
@@ -1062,6 +1062,83 @@
       },
       "stamps": {
         "states": "2026-12-12T23:29:39.507Z"
+      }
+    },
+    "talkliketedthe9publicspeakingsecretsoftheworldstopminds": {
+      "updatedAt": "2026-12-14T05:30:48.299Z",
+      "value": {
+        "states": [
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-14T05:30:48.299Z"
+      }
+    },
+    "resolveconflictsinyourlife": {
+      "updatedAt": "2026-12-14T05:30:48.299Z",
+      "value": {
+        "states": [
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-14T05:30:48.299Z"
+      }
+    },
+    "inovasyonveinovasyonyonetimi": {
+      "updatedAt": "2026-12-14T05:30:48.299Z",
+      "value": {
+        "states": [
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-14T05:30:48.299Z"
+      }
+    },
+    "yeniurungelistirmedeinovasyonyeniuruninovasyonu": {
+      "updatedAt": "2026-12-14T05:30:48.299Z",
+      "value": {
+        "states": [
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-14T05:30:48.299Z"
+      }
+    },
+    "yazilimtestiisanalizikullanilabilirlik": {
+      "updatedAt": "2026-12-14T05:30:48.299Z",
+      "value": {
+        "states": [
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-14T05:30:48.299Z"
+      }
+    },
+    "yoneticilericinbilisimteknolojileriveenformasyonsistemleri": {
+      "updatedAt": "2026-12-14T05:30:48.299Z",
+      "value": {
+        "states": [
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-14T05:30:48.299Z"
+      }
+    },
+    "sprinthowtosolvebigproblemsandtestnewideasinjustfivedays": {
+      "updatedAt": "2026-12-14T05:30:48.299Z",
+      "value": {
+        "states": [
+          "alindi"
+        ]
+      },
+      "stamps": {
+        "states": "2026-12-14T05:30:48.299Z"
       }
     }
   },
